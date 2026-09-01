@@ -1,0 +1,70 @@
+{
+  "doc_id": "elec2026",
+  "title": "2026 전기표준품셈",
+  "pdf_path": "uploads/elec2026.pdf",
+  "pdf_sha256": "9b842207f01dae6c073e6fd6045ba39b91a4d8932918aaa09250430d54a081ff",
+  "pages": 669,
+  "llm_model": "gpt-5.6-sol",
+  "embedding_model": "text-embedding-3-large",
+  "embedding_dim": 3072,
+  "leaf_count": 825,
+  "chunk_count": 1640,
+  "auto_synonym_count": 1115,
+  "built_at": "2026-09-01 15:25:49",
+  "elapsed_sec": 4.9,
+  "report": {
+    "heading_candidates": 865,
+    "heading_rejected_font_or_title": 30,
+    "duplicates_resolved": [
+      {
+        "item_no": "4-29",
+        "title": "강관설치해설준용",
+        "pdf_page": 348,
+        "kept_page": 347,
+        "order_score": 1,
+        "reason": "중복 항목번호 — 문서 순서 불일치로 상호참조 판정"
+      },
+      {
+        "item_no": "4-84-1",
+        "title": "서버장치개별설치품적용)",
+        "pdf_page": 436,
+        "kept_page": 409,
+        "order_score": 1,
+        "reason": "중복 항목번호 — 문서 순서 불일치로 상호참조 판정"
+      },
+      {
+        "item_no": "5-1",
+        "title": "전선관배관별도계상",
+        "pdf_page": 411,
+        "kept_page": 474,
+        "order_score": 1,
+        "reason": "중복 항목번호 — 문서 순서 불일치로 상호참조 판정"
+      },
+      {
+        "item_no": "4-92-2",
+        "title": "조작부점검통합삭제",
+        "pdf_page": 443,
+        "kept_page": 442,
+        "order_score": 1,
+        "reason": "중복 항목번호 — 문서 순서 불일치로 상호참조 판정"
+      }
+    ],
+    "monotonic_warnings": 0,
+    "chapters": {
+      "1": 54,
+      "2": 123,
+      "3": 201,
+      "4": 215,
+      "5": 102,
+      "6": 8,
+      "7": 83,
+      "8": 9,
+      "9": 6,
+      "10": 24
+    },
+    "reference_items": 54,
+    "advisory_items": 4,
+    "items_without_notes": 114,
+    "items_without_labels": 0
+  }
+}
